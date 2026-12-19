@@ -22,23 +22,14 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[MongoDB Atlas Charts](https://www.mongodb.com/products/charts)**  
-  **Native database visualization embedded directly in MongoDB Atlas.** **Included at no extra cost on all dedicated and Flex clusters** with unlimited refreshes and scheduled reports . **Free tier for M0 clusters**: dashboards refresh every 4 hours, one scheduled report per project per week, and refresh limits apply to embedded charts—but user, dashboard, and chart counts are unlimited . **No seat-based licensing**; beyond included usage, **$1/GB transferred per month** . Best for teams already on Atlas wanting zero-integration visualization of their document data.
-
-- **[Preset](https://preset.io/)**  
-  **Managed Apache Superset in the cloud.** **Starter: free for up to 5 users** with unlimited dashboards and charts, 40+ visualization types, SQL Lab, and semantic layer—but **no RBAC, alerts, reports, embedding, or API** . **Professional: $20/user/month annual ($25 monthly)** adds unlimited users, 3 workspaces, RBAC, email/Slack reports and alerts, region choice, and a 14-day AI Chatbot trial . **Embedding is a paid add-on** with viewer licenses from **$500/month for 50 viewers** or **$10 per viewer** . **SSO, SCIM, dbt sync, and API access sit behind custom-priced Enterprise** . Best for teams wanting Superset's SQL Lab and chart types without operating Celery, Redis, and upgrades themselves.
-
-- **[Looker (Google Cloud)](https://cloud.google.com/looker)**  
-  **Enterprise BI built on LookML semantic modeling.** Governed self-service with consistent metric definitions—useful for standardizing embedded analytics across products. Quote-only enterprise contract.
-
-- **[Tableau Embedded](https://www.tableau.com/)**  
-  **Enterprise visualization with OEM embedding.** Custom-quoted; reportedly **$60K–$150K/year year-one floor** with per-viewer costs. Positioned for enterprises needing deep visualization capabilities and managed governance.
-
-- **[Power BI Embedded](https://azure.microsoft.com/en-us/products/power-bi/embedded/)**  
-  **Capacity-based embedding via Microsoft Fabric F-SKUs.** **F2 starts at ~$263/month PAYG**; app-owns-data means end users need no individual licenses—capacity covers them. Report builders still need Power BI Pro at $14/month. Best for Microsoft-heavy organizations wanting embedded analytics without per-viewer fees.
-
-- **[Sigma Computing](https://www.sigmacomputing.com/)**  
-  **Cloud-native BI with a spreadsheet-like interface for warehouse data.** Positioned for business users wanting SQL-level power without SQL. Pricing is quote-only.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Looker (Google Cloud)](https://cloud.google.com/looker)** | Enterprise BI built on LookML semantic modeling for governed self-service and embedded analytics. | Standard Edition starts at **$5,000/month** (~$60,000/year) for 1 instance, 10 Standard users, and 2 Developer users; extra users ~$30/mo (Viewer), ~$60/mo (Standard), ~$125/mo (Developer). | **90-day free trial** for a $0 Looker core instance (Standard, Enterprise, or Embed); expires after 90 days. New GCP accounts also get $300 in welcome credits for 90 days. | **~$350B+ annual revenue** (Alphabet / Google) |
+| **[Power BI Embedded](https://azure.microsoft.com/en-us/products/power-bi/embedded/)** | Capacity-based embedding via Microsoft Fabric F-SKUs and Azure A-SKUs; app-owns-data model without per-viewer fees. | **Fabric F2 starts at ~$263/month** PAYG (or Azure A1 at ~$1.00/hour); report builders require Power BI Pro at **$14/user/month**. | **60-day free trial** for Power BI Pro / Fabric, plus **free embed trial tokens** for local/staging dev testing (strictly capped in volume; not for production concurrency). | **~$281B annual revenue** (Microsoft, FY25) |
+| **[Tableau Embedded](https://www.tableau.com/)** | Enterprise visualization with OEM embedding, governed data sources, and Tableau Pulse. | Standard Edition starts at **$15/user/month** (Viewer), **$42/user/month** (Explorer), and **$75/user/month** (Creator), billed annually. | **14-day free trial** for Tableau Cloud and Tableau Desktop with full Creator-tier access (no credit card required). | **~$38B annual revenue** (Salesforce, FY25) |
+| **[MongoDB Atlas Charts](https://www.mongodb.com/products/charts)** | Native database visualization embedded directly in MongoDB Atlas for document data. | Included at **$0 extra** on dedicated and Flex clusters; beyond included usage, **$1/GB transferred per month** (no seat-based licensing). | **Forever-free M0 cluster tier**: unlimited users, dashboards, and charts; refreshes capped at every **4 hours**, 1 scheduled report/project/week, and refresh limits on embedded charts. | **~$2.5B annual revenue** (MongoDB, FY26) |
+| **[Sigma Computing](https://www.sigmacomputing.com/)** | Cloud-native BI with a spreadsheet-like interface for live-querying cloud data warehouses (Snowflake, Databricks, BigQuery). | Sales-led contracts; entry-level team deployments typically start around **$3,000–$5,000/month** depending on View/Act/Analyze/Build seat mix and compute. | **14-day free trial** connected to your cloud data warehouse; no permanent free tier. | **~$200M ARR** ($3B valuation) |
+| **[Preset](https://preset.io/)** | Managed Apache Superset in the cloud with 40+ visualization types, SQL Lab, and semantic layer. | **Professional: $20/user/month** (annual) or $25/mo monthly; **Embedded add-on starts at $500/month** for 50 viewers ($10/viewer). | **Forever-free Starter tier**: up to **5 users**, unlimited dashboards and charts, 40+ viz types, and SQL Lab—but no RBAC, alerts, reports, embedding, or API. | **~$3M–$5M est. ARR** (~$144M est. valuation) |
 
 ## Open-Source GitHub Projects
 
