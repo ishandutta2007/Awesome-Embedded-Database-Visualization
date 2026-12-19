@@ -1,6 +1,6 @@
 # Awesome-Embedded-Database-Visualization
 
-# Top Embedded Database Visualization Ecosystem
+## Top Embedded Database Visualization Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on In-App Dashboards, Embedded Analytics & Self-Hosted BI Platforms*  
